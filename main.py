@@ -17,8 +17,8 @@ import os
 # which is the joke: asked for a weakness, the speaker names the
 # room. Invented here; 1-140 characters per the gate.
 LINE = (
-    "The interview was going great until they asked about my "
-    "biggest weakness. 'Interviews.'"
+    "The interview was going great until they asked my biggest "
+    "weakness. 'Interviews.'"
 )
 
 
